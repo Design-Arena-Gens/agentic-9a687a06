@@ -1,0 +1,1 @@
+Seed poster placeholders. Replace with real assets if desired.
